@@ -1,6 +1,8 @@
 # Welcome to the wiki on how to use the FreeRTOS lib along FreeRTOS native API
-# The setup should have been already performed when following the instructions under template-project
 
+### [NOTE]
+The setup should have been already performed when following the instructions under template-project
+-----------------------
 
 In this wiki you will learn how to use the features the library offers, this include:
 
