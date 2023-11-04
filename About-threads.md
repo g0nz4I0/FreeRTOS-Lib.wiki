@@ -2,6 +2,9 @@ the thread constructor takes in a method, plus the arguments it should take, thi
 
 just create the threads you need in main.
 
+Working with Thread manager 
+
+
 ### **this_thread** namespace
 
 because of the way the FreeRTOS Kernel works functions within this namespace will capture the context in which they are called, the functions available are:
@@ -20,3 +23,20 @@ Example for toggling a led:
       rtos::this_thread::sleep_for(&ref,250);
      }
     }
+
+
+the this_thread namespace also allows for a thread to be notified via an ID that was previously specified in the constructor:
+
+`this_thread::wait_for_notif()`
+
+### ThreadManager
+
+allows to notify a thread via an id:
+`rtos::ThreadManager::notify_thread(id)`
+
+also when a thread is created it automatically calls:
+
+ `register_thread(id,thread*)`
+
+and registers itself in the thread manager
+
