@@ -1,8 +1,7 @@
 the thread constructor takes in a method, plus the arguments it should take, this is properly documented in the doxygen
 
-just create the threads you need in main.
+just create the threads you need in main. The way the autocomplete suggests you
 
-Working with Thread manager 
 
 
 ### **this_thread** namespace
